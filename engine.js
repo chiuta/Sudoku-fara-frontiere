@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT · Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio)
+/* SPDX-License-Identifier: Apache-2.0 · Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio)
    SUDOKU FĂRĂ FRONTIERE — motor (solver cu propagare + generator cu soluție unică)
    Fără dependențe, fără rețea. Rulează în browser, în Worker și în Node. */
 (function (root) {

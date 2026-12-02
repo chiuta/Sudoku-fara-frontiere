@@ -8,7 +8,7 @@ Limbile interfeței: **Română, English, Français, Italiano, Español, Portugu
 
 Atlas de variante Sudoku, cu generator și rezolvator care rulează local — într-un singur fișier HTML.
 
-**Licență:** [MIT](LICENSE) · **Live:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Ghid ilustrat (o singură pagină):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.html>
+**Licență:** [Apache-2.0](LICENSE) · **Live:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Ghid ilustrat (o singură pagină):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.html>
 
 ![Câteva variante, după „Pas cu pas”](docs/screenshot.png)
 
@@ -238,7 +238,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: <alexio@trom.tf>.
 
 ## Rezumat
 
-Un atlas de 136 de intrări Sudoku (≈130 cu reguli distincte; Subsol, Zero și Lexrows sunt aproape dubluri ale altor variante și o spun în fișa lor) (plus 7 moduri de joc: Orb, Memory, Marathon, Duel, Hardcore, Puzzle-ul zilei, Sound) cu generator și solver local, într-un singur fișier HTML. Puzzle-urile se generează în browser cu soluție unică demonstrată (indiciile se elimină doar cât timp un solver cu propagare confirmă unicitatea). Include un mixer de reguli personalizate, notițe/undo/indicii, coduri de partajare, un solver clasic 9×9, export CSV și citare BibTeX. Fără cereri de rețea; starea se stochează în `localStorage` (`sff_*`). Dificultatea (ușor/mediu/greu) este doar numărul de indicii păstrate; fiecare puzzle afișează și o valoare măsurată: câte ramificări are nevoie un solver cu propagare (0 = se rezolvă doar prin propagare). Aceasta este munca solverului, nu o evaluare a tehnicilor umane. Rulează `node test.js` pentru suita de teste a motorului. Licență: MIT (vezi `LICENSE`), acoperind codul, textele și capturile de ecran.
+Un atlas de 136 de intrări Sudoku (≈130 cu reguli distincte; Subsol, Zero și Lexrows sunt aproape dubluri ale altor variante și o spun în fișa lor) (plus 7 moduri de joc: Orb, Memory, Marathon, Duel, Hardcore, Puzzle-ul zilei, Sound) cu generator și solver local, într-un singur fișier HTML. Puzzle-urile se generează în browser cu soluție unică demonstrată (indiciile se elimină doar cât timp un solver cu propagare confirmă unicitatea). Include un mixer de reguli personalizate, notițe/undo/indicii, coduri de partajare, un solver clasic 9×9, export CSV și citare BibTeX. Fără cereri de rețea; starea se stochează în `localStorage` (`sff_*`). Dificultatea (ușor/mediu/greu) este doar numărul de indicii păstrate; fiecare puzzle afișează și o valoare măsurată: câte ramificări are nevoie un solver cu propagare (0 = se rezolvă doar prin propagare). Aceasta este munca solverului, nu o evaluare a tehnicilor umane. Rulează `node test.js` pentru suita de teste a motorului. Licență: Apache-2.0 (vezi `LICENSE`), acoperind codul, textele și capturile de ecran.
 
 README-ul (în română) conține un ghid de utilizare cu capturi de ecran ale interfeței și un catalog cu două capturi de ecran reale, regulile și un cod reproductibil pentru fiecare dintre cele 136 de variante (`screens/`).
 

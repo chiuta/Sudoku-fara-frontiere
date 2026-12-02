@@ -21,4 +21,4 @@ La CI vérifie aussi que `index.html` correspond exactement aux sources.
 3. Un validateur indépendant dans `test.js` (`semantic`), écrit à partir du texte de la fiche, et non copié du moteur.
 4. Conservez la compatibilité des codes de partage : les changements qui modifient ce qu'un code existant génère sont notés dans `CHANGELOG.md`.
 
-Licence : MIT (voir `LICENSE`) ; les contributions sont sous la même licence.
+Licence : Apache-2.0 (voir `LICENSE`) ; les contributions sont sous la même licence.

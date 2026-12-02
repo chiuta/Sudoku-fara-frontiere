@@ -8,7 +8,7 @@ Idiomas de la interfaz: **Română, English, Français, Italiano, Español, Port
 
 Un atlas de variantes del Sudoku, con generador y resolutor que se ejecutan en local — en un único archivo HTML.
 
-**Licencia:** [MIT](LICENSE) · **Aplicación en línea:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Guía ilustrada (una sola página):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.es.html>
+**Licencia:** [Apache-2.0](LICENSE) · **Aplicación en línea:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Guía ilustrada (una sola página):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.es.html>
 
 ![Algunas variantes, tras «Paso a paso»](docs/screenshot.png)
 
@@ -233,7 +233,7 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: <alexio@trom.tf>.
 
 ## Resumen
 
-Un atlas de 136 entradas de Sudoku (≈130 con reglas distintas; Sótano, Cero y Filas lexicográficas son casi duplicados de otras variantes y lo dicen en sus fichas) (más 7 modos de juego: Orb, Memoria, Maratón, Duelo, Hardcore, Puzle del día, Sonoro) con generador y resolutor locales, en un solo archivo HTML. Los puzles se generan en el navegador con una solución única demostrada (las cifras dadas solo se quitan mientras un resolutor con propagación confirme la unicidad). Incluye un mezclador de reglas personalizado, notas/deshacer/pistas, códigos para compartir, un resolutor clásico 9×9, exportación CSV y cita BibTeX. Sin solicitudes de red; el estado se guarda en `localStorage` (`sff_*`). La dificultad (fácil/medio/difícil) es solo el número de cifras dadas conservadas; cada puzle muestra además una cifra medida: cuántas ramificaciones necesita un resolutor con propagación (0 = se resuelve solo por propagación). Es esfuerzo del resolutor, no una valoración de técnicas humanas. Ejecuta `node test.js` para el conjunto de pruebas del motor. Licencia: MIT (véase `LICENSE`), que abarca código, textos y capturas.
+Un atlas de 136 entradas de Sudoku (≈130 con reglas distintas; Sótano, Cero y Filas lexicográficas son casi duplicados de otras variantes y lo dicen en sus fichas) (más 7 modos de juego: Orb, Memoria, Maratón, Duelo, Hardcore, Puzle del día, Sonoro) con generador y resolutor locales, en un solo archivo HTML. Los puzles se generan en el navegador con una solución única demostrada (las cifras dadas solo se quitan mientras un resolutor con propagación confirme la unicidad). Incluye un mezclador de reglas personalizado, notas/deshacer/pistas, códigos para compartir, un resolutor clásico 9×9, exportación CSV y cita BibTeX. Sin solicitudes de red; el estado se guarda en `localStorage` (`sff_*`). La dificultad (fácil/medio/difícil) es solo el número de cifras dadas conservadas; cada puzle muestra además una cifra medida: cuántas ramificaciones necesita un resolutor con propagación (0 = se resuelve solo por propagación). Es esfuerzo del resolutor, no una valoración de técnicas humanas. Ejecuta `node test.js` para el conjunto de pruebas del motor. Licencia: Apache-2.0 (véase `LICENSE`), que abarca código, textos y capturas.
 
 Este README contiene una guía de uso con capturas de la interfaz y un catálogo con dos capturas reales, las reglas y un código reproducible para cada una de las 136 variantes (`screens/`).
 

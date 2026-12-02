@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT · Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio) */
+/* SPDX-License-Identifier: Apache-2.0 · Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio) */
 /* Sudoku fără frontiere — interfață. Fără rețea; stocare locală cu prefixul sudoku-fara-frontiere. (migrare din vechiul sff_). */
 (function () {
 'use strict';

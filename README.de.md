@@ -8,7 +8,7 @@ Oberflächensprachen: **Română, English, Français, Italiano, Español, Portug
 
 Ein Atlas von Sudoku-Varianten, mit Generator und Löser, die lokal laufen — in einer einzigen HTML-Datei.
 
-**Lizenz:** [MIT](LICENSE) · **Online-App:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Bebilderter Leitfaden (eine einzige Seite):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.de.html>
+**Lizenz:** [Apache-2.0](LICENSE) · **Online-App:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Bebilderter Leitfaden (eine einzige Seite):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.de.html>
 
 ![Einige Varianten, nach „Schritt für Schritt“](docs/screenshot.png)
 
@@ -233,7 +233,7 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: <alexio@trom.tf>.
 
 ## Zusammenfassung
 
-Ein Atlas mit 136 Sudoku-Einträgen (≈130 mit eigenen Regeln; Untergeschoss, Null und Lexikografische Zeilen sind nahezu Duplikate anderer Varianten und sagen das in ihren Datenblättern) (dazu 7 Spielmodi: Orb, Gedächtnis, Marathon, Duell, Hardcore, Rätsel des Tages, Klang) mit lokalem Generator und Löser, in einer HTML-Datei. Die Rätsel werden im Browser mit bewiesen eindeutiger Lösung erzeugt (gegebene Ziffern werden nur entfernt, solange ein Propagations-Löser die Eindeutigkeit bestätigt). Enthält einen Mixer für eigene Regeln, Notizen/Rückgängig/Hinweise, Teilen-Codes, einen klassischen 9×9-Löser, CSV-Export und BibTeX-Zitat. Keine Netzwerkanfragen; der Zustand wird in `localStorage` (`sff_*`) gespeichert. Die Schwierigkeit (leicht/mittel/schwer) ist nur die Anzahl der beibehaltenen gegebenen Ziffern; jedes Rätsel zeigt außerdem einen gemessenen Wert: wie viele Verzweigungen ein Propagations-Löser braucht (0 = allein durch Propagation lösbar). Das ist Löseraufwand, keine Bewertung menschlicher Techniken. Führe `node test.js` für die Testsuite der Engine aus. Lizenz: MIT (siehe `LICENSE`), für Code, Texte und Screenshots.
+Ein Atlas mit 136 Sudoku-Einträgen (≈130 mit eigenen Regeln; Untergeschoss, Null und Lexikografische Zeilen sind nahezu Duplikate anderer Varianten und sagen das in ihren Datenblättern) (dazu 7 Spielmodi: Orb, Gedächtnis, Marathon, Duell, Hardcore, Rätsel des Tages, Klang) mit lokalem Generator und Löser, in einer HTML-Datei. Die Rätsel werden im Browser mit bewiesen eindeutiger Lösung erzeugt (gegebene Ziffern werden nur entfernt, solange ein Propagations-Löser die Eindeutigkeit bestätigt). Enthält einen Mixer für eigene Regeln, Notizen/Rückgängig/Hinweise, Teilen-Codes, einen klassischen 9×9-Löser, CSV-Export und BibTeX-Zitat. Keine Netzwerkanfragen; der Zustand wird in `localStorage` (`sff_*`) gespeichert. Die Schwierigkeit (leicht/mittel/schwer) ist nur die Anzahl der beibehaltenen gegebenen Ziffern; jedes Rätsel zeigt außerdem einen gemessenen Wert: wie viele Verzweigungen ein Propagations-Löser braucht (0 = allein durch Propagation lösbar). Das ist Löseraufwand, keine Bewertung menschlicher Techniken. Führe `node test.js` für die Testsuite der Engine aus. Lizenz: Apache-2.0 (siehe `LICENSE`), für Code, Texte und Screenshots.
 
 Diese README enthält einen Leitfaden mit Screenshots der Oberfläche und einen Katalog mit zwei echten Screenshots, den Regeln und einem reproduzierbaren Code für jede der 136 Varianten (`screens/`).
 

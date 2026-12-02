@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: MIT · Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio)
+/* SPDX-License-Identifier: Apache-2.0 · Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio)
    Teste pentru motorul Sudoku fără frontiere. Rulare: node test.js [preset] */
 'use strict';
 const SFF = require('./engine.js');

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT · Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio)
+# SPDX-License-Identifier: Apache-2.0 · Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio)
 import re
 r=lambda p:open(p,encoding='utf8').read()
 t=r('src/template.html')

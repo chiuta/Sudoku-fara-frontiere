@@ -21,4 +21,4 @@ A CI azt is ellenőrzi, hogy az `index.html` pontosan megfelel a forrásoknak.
 3. Független validátor a `test.js`-ben (`semantic`), az adatlap szövegéből írva, nem a motorból másolva.
 4. Őrizd meg a megosztási kódok kompatibilitását: azokat a változtatásokat, amelyek módosítják, mit generál egy meglévő kód, a `CHANGELOG.md`-ben kell jelezni.
 
-Licenc: MIT (lásd a `LICENSE` fájlt); a közreműködések ugyanezen licenc alatt állnak.
+Licenc: Apache-2.0 (lásd a `LICENSE` fájlt); a közreműködések ugyanezen licenc alatt állnak.

@@ -8,7 +8,7 @@ Lingue dell'interfaccia: **Română, English, Français, Italiano, Español, Por
 
 Un atlante di varianti del Sudoku, con generatore e risolutore che funzionano in locale — in un unico file HTML.
 
-**Licenza:** [MIT](LICENSE) · **Applicazione online:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Guida illustrata (una sola pagina):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.it.html>
+**Licenza:** [Apache-2.0](LICENSE) · **Applicazione online:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Guida illustrata (una sola pagina):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.it.html>
 
 ![Alcune varianti, dopo «Passo dopo passo»](docs/screenshot.png)
 
@@ -233,7 +233,7 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: <alexio@trom.tf>.
 
 ## Sintesi
 
-Un atlante di 136 voci di Sudoku (≈130 con regole distinte; Seminterrato, Zero e Righe lessicografiche sono quasi duplicati di altre varianti e lo dicono nelle schede) (più 7 modalità di gioco: Orb, Memoria, Maratona, Duello, Hardcore, Puzzle del giorno, Sonoro) con generatore e risolutore locali, in un unico file HTML. I puzzle sono generati nel browser con una soluzione unica dimostrata (le cifre date vengono tolte solo finché un risolutore a propagazione conferma l'unicità). Include un mixer di regole personalizzato, appunti/annulla/suggerimenti, codici di condivisione, un risolutore classico 9×9, esportazione CSV e citazione BibTeX. Nessuna richiesta di rete; lo stato è memorizzato in `localStorage` (`sff_*`). La difficoltà (facile/medio/difficile) è solo il numero di cifre date conservate; ogni puzzle mostra anche un valore misurato: di quante ramificazioni ha bisogno un risolutore a propagazione (0 = risolto per sola propagazione). È lo sforzo del risolutore, non una valutazione delle tecniche umane. Esegui `node test.js` per la suite di test del motore. Licenza: MIT (vedi `LICENSE`), che copre codice, testi e schermate.
+Un atlante di 136 voci di Sudoku (≈130 con regole distinte; Seminterrato, Zero e Righe lessicografiche sono quasi duplicati di altre varianti e lo dicono nelle schede) (più 7 modalità di gioco: Orb, Memoria, Maratona, Duello, Hardcore, Puzzle del giorno, Sonoro) con generatore e risolutore locali, in un unico file HTML. I puzzle sono generati nel browser con una soluzione unica dimostrata (le cifre date vengono tolte solo finché un risolutore a propagazione conferma l'unicità). Include un mixer di regole personalizzato, appunti/annulla/suggerimenti, codici di condivisione, un risolutore classico 9×9, esportazione CSV e citazione BibTeX. Nessuna richiesta di rete; lo stato è memorizzato in `localStorage` (`sff_*`). La difficoltà (facile/medio/difficile) è solo il numero di cifre date conservate; ogni puzzle mostra anche un valore misurato: di quante ramificazioni ha bisogno un risolutore a propagazione (0 = risolto per sola propagazione). È lo sforzo del risolutore, non una valutazione delle tecniche umane. Esegui `node test.js` per la suite di test del motore. Licenza: Apache-2.0 (vedi `LICENSE`), che copre codice, testi e schermate.
 
 Questo README contiene una guida all'uso con schermate dell'interfaccia e un catalogo con due schermate reali, le regole e un codice riproducibile per ciascuna delle 136 varianti (`screens/`).
 

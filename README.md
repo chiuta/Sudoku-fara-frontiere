@@ -8,7 +8,7 @@ Interface languages: **Română, English, Français, Italiano, Español, Portugu
 
 An atlas of Sudoku variants, with a generator and solver that run locally — in a single HTML file.
 
-**License:** [MIT](LICENSE) · **Live:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Illustrated guide (single page):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.en.html>
+**License:** [Apache-2.0](LICENSE) · **Live:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Illustrated guide (single page):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.en.html>
 
 ![A few variants, after “Step by step”](docs/screenshot.png)
 
@@ -237,7 +237,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: <alexio@trom.tf>.
 
 ## Summary
 
-An atlas of 136 Sudoku entries (≈130 with distinct rules; Basement, Zero and Lexicographic rows are near-duplicates of other variants and say so in their sheets) (plus 7 game modes: Orb, Memory, Marathon, Duel, Hardcore, Puzzle of the day, Sound) with a local generator and solver, in one HTML file. Puzzles are generated in the browser with a proven unique solution (givens are removed only while a propagating solver confirms uniqueness). Includes a custom rule mixer, notes/undo/hints, share codes, a classic 9×9 solver, CSV export and BibTeX citation. No network requests; state is stored in `localStorage` (`sff_*`). Difficulty (easy/medium/hard) is only the number of givens kept; each puzzle also shows a measured figure: how many branches a propagating solver needs (0 = solves by propagation alone). That is solver effort, not a human technique rating. Run `node test.js` for the engine test suite. Licence: MIT (see `LICENSE`), covering code, texts and screenshots.
+An atlas of 136 Sudoku entries (≈130 with distinct rules; Basement, Zero and Lexicographic rows are near-duplicates of other variants and say so in their sheets) (plus 7 game modes: Orb, Memory, Marathon, Duel, Hardcore, Puzzle of the day, Sound) with a local generator and solver, in one HTML file. Puzzles are generated in the browser with a proven unique solution (givens are removed only while a propagating solver confirms uniqueness). Includes a custom rule mixer, notes/undo/hints, share codes, a classic 9×9 solver, CSV export and BibTeX citation. No network requests; state is stored in `localStorage` (`sff_*`). Difficulty (easy/medium/hard) is only the number of givens kept; each puzzle also shows a measured figure: how many branches a propagating solver needs (0 = solves by propagation alone). That is solver effort, not a human technique rating. Run `node test.js` for the engine test suite. Licence: Apache-2.0 (see `LICENSE`), covering code, texts and screenshots.
 
 This README contains a usage guide with screenshots of the interface and a catalogue with two real screenshots, the rules and a reproducible code for each of the 136 variants (`screens/`).
 

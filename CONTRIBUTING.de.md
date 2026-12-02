@@ -21,4 +21,4 @@ Die CI prüft außerdem, dass `index.html` genau den Quellen entspricht.
 3. Ein unabhängiger Validator in `test.js` (`semantic`), geschrieben nach dem Text des Steckbriefs, nicht aus der Engine kopiert.
 4. Wahre die Kompatibilität der Teilen-Codes: Änderungen, die verändern, was ein bestehender Code erzeugt, werden in `CHANGELOG.md` vermerkt.
 
-Lizenz: MIT (siehe `LICENSE`); Beiträge stehen unter derselben Lizenz.
+Lizenz: Apache-2.0 (siehe `LICENSE`); Beiträge stehen unter derselben Lizenz.

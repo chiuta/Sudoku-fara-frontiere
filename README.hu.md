@@ -8,7 +8,7 @@ A felület nyelvei: **Română, English, Français, Italiano, Español, Portugu�
 
 Sudoku-változatok atlasza helyben futó generátorral és megoldóval — egyetlen HTML-fájlban.
 
-**Licenc:** [MIT](LICENSE) · **Online alkalmazás:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Illusztrált útmutató (egyetlen oldal):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.hu.html>
+**Licenc:** [Apache-2.0](LICENSE) · **Online alkalmazás:** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Illusztrált útmutató (egyetlen oldal):** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.hu.html>
 
 ![Néhány változat a „Lépésről lépésre” után](docs/screenshot.png)
 
@@ -233,7 +233,7 @@ Alexio — Alexandru-Ionuț Chiuță, elérhetőség: <alexio@trom.tf>.
 
 ## Összefoglaló
 
-136 Sudoku-bejegyzésből álló atlasz (≈130 külön szabályrendszerrel; a Pince, a Nullás és a Lexikografikus sorok más változatok közeli másolatai, és a lapjaikon ezt kimondják) (plusz 7 játékmód: Orb, Memória, Maraton, Párbaj, Hardcore, A nap rejtvénye, Hangos) helyi generátorral és megoldóval, egyetlen HTML-fájlban. A rejtvényeket a böngésző generálja bizonyítottan egyértelmű megoldással (a megadott számjegyeket csak addig távolítja el, amíg egy propagációs megoldó megerősíti az egyértelműséget). Tartalmaz saját szabálykeverőt, jegyzeteket/visszavonást/tippeket, megosztási kódokat, klasszikus 9×9-es megoldót, CSV-exportot és BibTeX-hivatkozást. Nincsenek hálózati kérések; az állapot a `localStorage`-ban van tárolva (`sff_*`). A nehézség (könnyű/közepes/nehéz) csupán a megtartott megadott számjegyek száma; minden rejtvény mért értéket is mutat: hány elágazásra van szüksége egy propagációs megoldónak (0 = csak propagációval megoldható). Ez a megoldó erőfeszítése, nem az emberi technikák értékelése. A motor tesztcsomagjához futtasd a `node test.js` parancsot. Licenc: MIT (lásd a `LICENSE` fájlt), amely a kódra, a szövegekre és a képernyőképekre vonatkozik.
+136 Sudoku-bejegyzésből álló atlasz (≈130 külön szabályrendszerrel; a Pince, a Nullás és a Lexikografikus sorok más változatok közeli másolatai, és a lapjaikon ezt kimondják) (plusz 7 játékmód: Orb, Memória, Maraton, Párbaj, Hardcore, A nap rejtvénye, Hangos) helyi generátorral és megoldóval, egyetlen HTML-fájlban. A rejtvényeket a böngésző generálja bizonyítottan egyértelmű megoldással (a megadott számjegyeket csak addig távolítja el, amíg egy propagációs megoldó megerősíti az egyértelműséget). Tartalmaz saját szabálykeverőt, jegyzeteket/visszavonást/tippeket, megosztási kódokat, klasszikus 9×9-es megoldót, CSV-exportot és BibTeX-hivatkozást. Nincsenek hálózati kérések; az állapot a `localStorage`-ban van tárolva (`sff_*`). A nehézség (könnyű/közepes/nehéz) csupán a megtartott megadott számjegyek száma; minden rejtvény mért értéket is mutat: hány elágazásra van szüksége egy propagációs megoldónak (0 = csak propagációval megoldható). Ez a megoldó erőfeszítése, nem az emberi technikák értékelése. A motor tesztcsomagjához futtasd a `node test.js` parancsot. Licenc: Apache-2.0 (lásd a `LICENSE` fájlt), amely a kódra, a szövegekre és a képernyőképekre vonatkozik.
 
 Ez a README tartalmaz egy használati útmutatót a felület képernyőképeivel, valamint egy katalógust, amely a 136 változat mindegyikéhez két valódi képernyőképet, a szabályokat és egy reprodukálható kódot tartalmaz (`screens/`).
 

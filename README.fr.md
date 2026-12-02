@@ -8,7 +8,7 @@ Langues de l'interface : **Română, English, Français, Italiano, Español, Por
 
 Un atlas de variantes de Sudoku, avec un générateur et un solveur qui s'exécutent en local — dans un seul fichier HTML.
 
-**Licence :** [MIT](LICENSE) · **Application en ligne :** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Guide illustré (une seule page) :** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.fr.html>
+**Licence :** [Apache-2.0](LICENSE) · **Application en ligne :** <https://chiuta.github.io/Sudoku-fara-frontiere/> · **Guide illustré (une seule page) :** <https://chiuta.github.io/Sudoku-fara-frontiere/docs/GHID.fr.html>
 
 ![Quelques variantes, après « Pas à pas »](docs/screenshot.png)
 
@@ -233,7 +233,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact : <alexio@trom.tf>.
 
 ## Résumé
 
-Un atlas de 136 entrées de Sudoku (≈130 aux règles distinctes ; Sous-sol, Zéro et Lignes lexicographiques sont des quasi-doublons d'autres variantes et le disent dans leurs fiches) (plus 7 modes de jeu : Orb, Mémoire, Marathon, Duel, Hardcore, Puzzle du jour, Sonore) avec un générateur et un solveur locaux, dans un seul fichier HTML. Les puzzles sont générés dans le navigateur avec une solution unique démontrée (les chiffres donnés ne sont retirés que tant qu'un solveur à propagation confirme l'unicité). Comprend un mélangeur de règles personnalisé, notes/annulation/indices, codes de partage, un solveur classique 9×9, l'export CSV et la citation BibTeX. Aucune requête réseau ; l'état est stocké dans `localStorage` (`sff_*`). La difficulté (facile/moyen/difficile) n'est que le nombre de chiffres donnés conservés ; chaque puzzle affiche aussi une valeur mesurée : le nombre de ramifications dont a besoin un solveur à propagation (0 = résolu par la seule propagation). C'est l'effort du solveur, et non une évaluation des techniques humaines. Exécutez `node test.js` pour la suite de tests du moteur. Licence : MIT (voir `LICENSE`), couvrant le code, les textes et les captures.
+Un atlas de 136 entrées de Sudoku (≈130 aux règles distinctes ; Sous-sol, Zéro et Lignes lexicographiques sont des quasi-doublons d'autres variantes et le disent dans leurs fiches) (plus 7 modes de jeu : Orb, Mémoire, Marathon, Duel, Hardcore, Puzzle du jour, Sonore) avec un générateur et un solveur locaux, dans un seul fichier HTML. Les puzzles sont générés dans le navigateur avec une solution unique démontrée (les chiffres donnés ne sont retirés que tant qu'un solveur à propagation confirme l'unicité). Comprend un mélangeur de règles personnalisé, notes/annulation/indices, codes de partage, un solveur classique 9×9, l'export CSV et la citation BibTeX. Aucune requête réseau ; l'état est stocké dans `localStorage` (`sff_*`). La difficulté (facile/moyen/difficile) n'est que le nombre de chiffres donnés conservés ; chaque puzzle affiche aussi une valeur mesurée : le nombre de ramifications dont a besoin un solveur à propagation (0 = résolu par la seule propagation). C'est l'effort du solveur, et non une évaluation des techniques humaines. Exécutez `node test.js` pour la suite de tests du moteur. Licence : Apache-2.0 (voir `LICENSE`), couvrant le code, les textes et les captures.
 
 Ce README contient un guide d'utilisation avec des captures de l'interface et un catalogue avec deux captures réelles, les règles et un code reproductible pour chacune des 136 variantes (`screens/`).
 

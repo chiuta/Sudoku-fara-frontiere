@@ -2,7 +2,7 @@
   "name": "sudoku-fara-frontiere",
   "version": "2.3.4",
   "description": "Atlas de variante Sudoku cu generator și rezolvator, într-un singur fișier HTML, offline.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "Alexandru-Ionuț Chiuță (Alexio) <alexio@trom.tf>",
   "homepage": "https://chiuta.github.io/Sudoku-fara-frontiere/",
   "repository": { "type": "git", "url": "git+https://github.com/chiuta/Sudoku-fara-frontiere.git" },
