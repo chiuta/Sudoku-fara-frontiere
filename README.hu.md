@@ -183,7 +183,7 @@ test.js             suita de teste (node test.js)
 docs/               capturi (docs/screens), catalogul pe categorii (docs/catalog), GHID.html + GHID.<lang>.html (ghid ilustrat; se văd pe Pages)
 CHANGELOG.md        istoric versiuni
 CONTRIBUTING.md     cum contribui
-LICENSE             MIT
+LICENSE             Apache-2.0
 ```
 
 Közzététel a GitHub Pages-en: Settings → Pages → Branch `main`, mappa `/ (root)`; az `index.html` a gyökérben van, és csak relatív útvonalakat használ, ezért a `https://<felhasználó>.github.io/<tároló>/` cím alatt is működik. Lásd a [`CHANGELOG.md`](CHANGELOG.md) és a [`CONTRIBUTING.hu.md`](CONTRIBUTING.hu.md) fájlt.

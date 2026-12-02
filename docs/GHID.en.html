@@ -198,7 +198,7 @@ test.js             suita de teste (node test.js)
 docs/               capturi (docs/screens), catalogul pe categorii (docs/catalog), GHID.html (se vede pe Pages, nu în GitHub: fișierul are ~6 MB)
 CHANGELOG.md        istoric versiuni
 CONTRIBUTING.md     cum contribui
-LICENSE             MIT</code></pre>
+LICENSE             Apache-2.0</code></pre>
 <p>Publishing on GitHub Pages: Settings → Pages → Branch <code>main</code>, folder <code>/ (root)</code>; <code>index.html</code> is at the root and uses only relative paths, so it also works under <code>https://&lt;user&gt;.github.io/&lt;repository&gt;/</code>. See <a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a> and <a href="../CONTRIBUTING.md"><code>CONTRIBUTING.md</code></a>.</p>
 <h2 id="running-locally--offline">Running locally / offline</h2>
 <p>Download <code>index.html</code> and open it in a browser; it needs no internet.</p>
@@ -221,7 +221,7 @@ node test.js killer     # o singură variantă</code></pre>
 <h2 id="author">Author</h2>
 <p>Alexio — Alexandru-Ionuț Chiuță, contact: <a href="mailto:alexio@trom.tf">alexio@trom.tf</a>.</p>
 <h2 id="summary">Summary</h2>
-<p>An atlas of 136 Sudoku entries (≈130 with distinct rules; Basement, Zero and Lexicographic rows are near-duplicates of other variants and say so in their sheets) (plus 7 game modes: Orb, Memory, Marathon, Duel, Hardcore, Puzzle of the day, Sound) with a local generator and solver, in one HTML file. Puzzles are generated in the browser with a proven unique solution (givens are removed only while a propagating solver confirms uniqueness). Includes a custom rule mixer, notes/undo/hints, share codes, a classic 9×9 solver, CSV export and BibTeX citation. No network requests; state is stored in <code>localStorage</code> (<code>sff_*</code>). Difficulty (easy/medium/hard) is only the number of givens kept; each puzzle also shows a measured figure: how many branches a propagating solver needs (0 = solves by propagation alone). That is solver effort, not a human technique rating. Run <code>node test.js</code> for the engine test suite. Licence: MIT (see <code>LICENSE</code>), covering code, texts and screenshots.</p>
+<p>An atlas of 136 Sudoku entries (≈130 with distinct rules; Basement, Zero and Lexicographic rows are near-duplicates of other variants and say so in their sheets) (plus 7 game modes: Orb, Memory, Marathon, Duel, Hardcore, Puzzle of the day, Sound) with a local generator and solver, in one HTML file. Puzzles are generated in the browser with a proven unique solution (givens are removed only while a propagating solver confirms uniqueness). Includes a custom rule mixer, notes/undo/hints, share codes, a classic 9×9 solver, CSV export and BibTeX citation. No network requests; state is stored in <code>localStorage</code> (<code>sff_*</code>). Difficulty (easy/medium/hard) is only the number of givens kept; each puzzle also shows a measured figure: how many branches a propagating solver needs (0 = solves by propagation alone). That is solver effort, not a human technique rating. Run <code>node test.js</code> for the engine test suite. Licence: Apache-2.0 (see <code>LICENSE</code>), covering code, texts and screenshots.</p>
 <p>This README contains a usage guide with screenshots of the interface and a catalogue with two real screenshots, the rules and a reproducible code for each of the 136 variants (<code>screens/</code>).</p>
 <h2 id="notes-v14">Notes v1.4</h2>
 <ul>

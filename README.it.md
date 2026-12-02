@@ -183,7 +183,7 @@ test.js             suita de teste (node test.js)
 docs/               capturi (docs/screens), catalogul pe categorii (docs/catalog), GHID.html + GHID.<lang>.html (ghid ilustrat; se văd pe Pages)
 CHANGELOG.md        istoric versiuni
 CONTRIBUTING.md     cum contribui
-LICENSE             MIT
+LICENSE             Apache-2.0
 ```
 
 Pubblicazione su GitHub Pages: Settings → Pages → Branch `main`, cartella `/ (root)`; `index.html` è nella radice e usa solo percorsi relativi, quindi funziona anche sotto `https://<utente>.github.io/<repository>/`. Vedi [`CHANGELOG.md`](CHANGELOG.md) e [`CONTRIBUTING.it.md`](CONTRIBUTING.it.md).
