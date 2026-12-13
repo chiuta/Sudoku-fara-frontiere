@@ -221,7 +221,7 @@ Egyetlen fájl, az `index.html` (a `src/` és az `engine.js` fájlokból épül 
 
 ## Licenc
 
-**MIT** — lásd a [`LICENSE`](LICENSE) fájlt. Az egész tárolóra vonatkozik: a kódra (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), a szövegekre (README, a lapok) és a `docs/screens/` képernyőképeire. Használhatod, másolhatod, módosíthatod, közzéteheted és eladhatod, feltéve, hogy megtartod a szerzői jogi közleményt és a licenc szövegét. A program „ahogy van” kerül rendelkezésre, garancia nélkül.
+**Apache-2.0** — lásd a [`LICENSE`](LICENSE) fájlt. Az egész tárolóra vonatkozik: a kódra (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), a szövegekre (README, a lapok) és a `docs/screens/` képernyőképeire. Használhatod, másolhatod, módosíthatod, közzéteheted és eladhatod, feltéve, hogy megtartod a szerzői jogi közleményt és a licenc szövegét. A program „ahogy van” kerül rendelkezésre, garancia nélkül.
 
 Megjegyzések:
 - Az alkalmazás nem tartalmaz külső könyvtárakat vagy erőforrásokat, ezért nincsenek betartandó harmadik fél licencek.

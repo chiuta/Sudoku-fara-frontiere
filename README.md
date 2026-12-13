@@ -225,7 +225,7 @@ A single file, `index.html` (built from `src/` and `engine.js` with `python3 bui
 
 ## License
 
-**MIT** — see [`LICENSE`](LICENSE). It applies to the whole repository: the code (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), the texts (README, the sheets) and the screenshots in `docs/screens/`. You may use, copy, modify, publish and sell, provided you keep the copyright notice and the text of the license. The program is provided “as is”, without warranties.
+**Apache-2.0** — see [`LICENSE`](LICENSE). It applies to the whole repository: the code (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), the texts (README, the sheets) and the screenshots in `docs/screens/`. You may use, copy, modify, publish and sell, provided you keep the copyright notice and the text of the license. The program is provided “as is”, without warranties.
 
 Notes:
 - The app includes no external libraries or resources, so there are no third-party licenses to comply with.

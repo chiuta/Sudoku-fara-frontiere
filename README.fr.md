@@ -221,7 +221,7 @@ Un seul fichier, `index.html` (construit à partir de `src/` et `engine.js` avec
 
 ## Licence
 
-**MIT** — voir [`LICENSE`](LICENSE). Elle s'applique à tout le dépôt : le code (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), les textes (README, les fiches) et les captures de `docs/screens/`. Vous pouvez utiliser, copier, modifier, publier et vendre, à condition de conserver la mention de droit d'auteur et le texte de la licence. Le programme est fourni « en l'état », sans garanties.
+**Apache-2.0** — voir [`LICENSE`](LICENSE). Elle s'applique à tout le dépôt : le code (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), les textes (README, les fiches) et les captures de `docs/screens/`. Vous pouvez utiliser, copier, modifier, publier et vendre, à condition de conserver la mention de droit d'auteur et le texte de la licence. Le programme est fourni « en l'état », sans garanties.
 
 Notes :
 - L'application n'inclut ni bibliothèques ni ressources externes, il n'y a donc pas de licences tierces à respecter.

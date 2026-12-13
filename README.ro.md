@@ -226,7 +226,7 @@ Un singur fișier, `index.html` (construit din `src/` și `engine.js` cu `python
 
 ## Licență
 
-**MIT** — vezi [`LICENSE`](LICENSE). Se aplică întregului depozit: codul (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), textele (README, fișele) și capturile din `docs/screens/`. Poți folosi, copia, modifica, publica și vinde, cu condiția să păstrezi nota de drepturi de autor și textul licenței. Programul e oferit „ca atare”, fără garanții.
+**Apache-2.0** — vezi [`LICENSE`](LICENSE). Se aplică întregului depozit: codul (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), textele (README, fișele) și capturile din `docs/screens/`. Poți folosi, copia, modifica, publica și vinde, cu condiția să păstrezi nota de drepturi de autor și textul licenței. Programul e oferit „ca atare”, fără garanții.
 
 Note:
 - Aplicația nu include biblioteci sau resurse externe, deci nu există licențe de terți de respectat.

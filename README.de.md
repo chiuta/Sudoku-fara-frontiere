@@ -221,7 +221,7 @@ Eine einzige Datei, `index.html` (aus `src/` und `engine.js` mit `python3 build.
 
 ## Lizenz
 
-**MIT** — siehe [`LICENSE`](LICENSE). Sie gilt für das gesamte Repository: den Code (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), die Texte (README, die Datenblätter) und die Screenshots in `docs/screens/`. Du darfst nutzen, kopieren, ändern, veröffentlichen und verkaufen, sofern du den Urheberrechtsvermerk und den Lizenztext beibehältst. Das Programm wird „wie besehen“ ohne Gewährleistung bereitgestellt.
+**Apache-2.0** — siehe [`LICENSE`](LICENSE). Sie gilt für das gesamte Repository: den Code (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), die Texte (README, die Datenblätter) und die Screenshots in `docs/screens/`. Du darfst nutzen, kopieren, ändern, veröffentlichen und verkaufen, sofern du den Urheberrechtsvermerk und den Lizenztext beibehältst. Das Programm wird „wie besehen“ ohne Gewährleistung bereitgestellt.
 
 Hinweise:
 - Die App enthält keine externen Bibliotheken oder Ressourcen, daher sind keine Drittlizenzen zu beachten.

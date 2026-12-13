@@ -221,7 +221,7 @@ Un solo file, `index.html` (costruito da `src/` e `engine.js` con `python3 build
 
 ## Licenza
 
-**MIT** — vedi [`LICENSE`](LICENSE). Si applica all'intero repository: il codice (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), i testi (README, le schede) e le schermate in `docs/screens/`. Puoi usare, copiare, modificare, pubblicare e vendere, a condizione di mantenere l'avviso di copyright e il testo della licenza. Il programma è fornito «così com'è», senza garanzie.
+**Apache-2.0** — vedi [`LICENSE`](LICENSE). Si applica all'intero repository: il codice (`engine.js`, `src/`, `build.py`, `test.js`, `index.html`), i testi (README, le schede) e le schermate in `docs/screens/`. Puoi usare, copiare, modificare, pubblicare e vendere, a condizione di mantenere l'avviso di copyright e il testo della licenza. Il programma è fornito «così com'è», senza garanzie.
 
 Note:
 - L'applicazione non include librerie o risorse esterne, quindi non ci sono licenze di terzi da rispettare.
