@@ -1,5 +1,9 @@
 # Istoric versiuni
 
+## Nepublicat
+
+- Câmpul „cod” acceptă acum coduri lipite din mesaje: dash tipografic (–, —), spații, majuscule, ghilimele și punct final sunt normalizate; validarea strictă rămâne neschimbată. Test nou `tests/paste-code.test.mjs`.
+
 ## 2.3.5 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

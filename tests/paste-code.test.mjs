@@ -1,0 +1,21 @@
+// Toleranță la lipirea codurilor de joc (dash tipografic, spații, majuscule, ghilimele). Rulare: PW_ROOT=<dir cu playwright> node tests/paste-code.test.mjs
+import {createRequire} from "module"; import path from "path"; import {fileURLToPath} from "url";
+const require = createRequire(process.env.PW_ROOT || import.meta.url); const {chromium} = require("playwright");
+const URL_ = "file://" + path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "index.html");
+let pass = 0, fail = 0; const eq = (a, b, m) => { if (JSON.stringify(a) === JSON.stringify(b)) pass++; else { fail++; console.log("  FAIL", m, JSON.stringify(a), "!=", JSON.stringify(b)); } };
+const browser = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined});
+const ctx = await browser.newContext({bypassCSP: true}); await ctx.addInitScript(() => { window.__SFF_TEST = {}; }); await ctx.route(/^https?:/, r => r.abort());
+const p = await ctx.newPage(); const errs = []; p.on("pageerror", e => errs.push(e.message));
+await p.goto(URL_); await p.waitForFunction(() => window.__SFF_TEST && typeof window.__SFF_TEST.parseCode === "function");
+const P = c => p.evaluate(c => { const r = window.__SFF_TEST.parseCode(c); return r && [r.preset, r.n, r.difficulty, r.seed]; }, c);
+const base = ["clasic", 9, "easy", 123];
+eq(await P("clasic-9-easy-123"), base, "cod normal");
+eq(await P("  Clasic–9–Easy–3 ".replace("–3 ", "–123 ")), base, "dash tipografic + majuscule + spații");
+eq(await P('"clasic-9-easy-123".'), base, "ghilimele și punct final");
+eq(await P("clasic - 9 - easy - 123"), base, "spații în jurul cratimelor");
+eq(await P("nu-exista-9-easy-1"), null, "preset inexistent respins");
+eq(await P("clasic-9-easy-99999999999"), null, "seed prea mare respins");
+eq(await P(""), null, "gol respins");
+eq(await P("x".repeat(500)), null, "prea lung respins");
+eq(errs, [], "fără erori JS");
+await browser.close(); console.log(`\n${pass} reușite, ${fail} eșuate`); process.exit(fail ? 1 : 0);

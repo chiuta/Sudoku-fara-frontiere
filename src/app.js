@@ -259,6 +259,9 @@ function okSeed(x) { return /^\d{1,10}$/.test(x) && +x <= 4294967295; }
 function parseCode(s) {
   s = String(s || '').trim();
   if (s.length > 400) return null;
+  /* toleranță la lipire: dash tipografic, spații, majuscule, ghilimele/paranteze din jur */
+  s = s.replace(/^[\s"'`(\[<]+|[\s"'`)\]>.,;]+$/g, '').replace(/[\u2010-\u2015\u2212]/g, '-').replace(/\s+/g, '');
+  if (s.indexOf('c~') !== 0 && s.indexOf('C~') !== 0) s = s.toLowerCase(); else s = 'c' + s.slice(1).toLowerCase();
   var at = s.indexOf('@'), md = null;
   if (at > 0) { md = s.slice(at + 1); s = s.slice(0, at); if (MODE_IDS.indexOf(md) < 0) return null; if (md === 'marathon') md = null; }
   var res = parseCode0(s); if (res) res._mode = md; return res;
@@ -278,6 +281,7 @@ function parseCode0(s) {
   if (!/^\d{1,2}$/.test(p[1]) || PRE[p[0]].sizes.indexOf(+p[1]) < 0 || (DIFFS.indexOf(p[2]) < 0 && !(TIERS.indexOf(p[2]) >= 0 && p[0] === 'clasic' && +p[1] === 9)) || !okSeed(p[3])) return null;
   return { preset: p[0], n: +p[1], difficulty: p[2], seed: +p[3] >>> 0, _v: p[0] };
 }
+if (window.__SFF_TEST) window.__SFF_TEST.parseCode = parseCode;
 $('b-new').onclick = function () { newFromUI(); };
 $('b-open').onclick = function () {
   var sp = parseCode($('code').value); if (!sp) { setMsg(t('badcode'), 'bad'); return; }
