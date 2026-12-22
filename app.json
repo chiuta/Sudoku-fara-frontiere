@@ -14,13 +14,13 @@
     "Worker"
   ],
   "storageKeys": [],
-  "sizeBytes": 1245647,
-  "sha256": "8808643a2869ea43824bdc9eae1fd549d98a97d52b30b6b2ad9b96ddf033db49",
+  "sizeBytes": 1248085,
+  "sha256": "ace4970a5b0d374739f89a735485aa97634d547f55384615f8d13a2b0ca911d7",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×7",
+      "script-src": "sha256×8",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "worker-src": "'self' blob:",
