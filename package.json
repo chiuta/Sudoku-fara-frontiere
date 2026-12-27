@@ -1,6 +1,6 @@
 {
   "name": "sudoku-fara-frontiere",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "description": "Atlas de variante Sudoku cu generator și rezolvator, într-un singur fișier HTML, offline.",
   "license": "Apache-2.0",
   "author": "Alexandru-Ionuț Chiuță (Alexio) <alexio@trom.tf>",
